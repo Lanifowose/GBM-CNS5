@@ -1,0 +1,41 @@
+project:
+  name: WHO2021 GBM IDH-wildtype Portfolio
+  version: 0.1.0
+  adult_min_age: 18
+
+who2021:
+  allow_historic_gbm_as_supporting_evidence: true
+  require_no_known_idh_mutation: true
+  require_no_known_defining_h3_alteration: true
+  # Operational CN-segment inference only; not a substitute for pathology/molecular review.
+  chromosome_call:
+    gain_log2_threshold: 0.20
+    loss_log2_threshold: -0.20
+    minimum_covered_fraction: 0.80
+
+gdc:
+  api: https://api.gdc.cancer.gov
+  projects:
+    - TCGA-GBM
+    - TCGA-LGG
+  primary_site: Brain
+  sample_types:
+    - Primary Tumor
+  expression:
+    data_category: Transcriptome Profiling
+    data_type: Gene Expression Quantification
+    workflow_type: STAR - Counts
+  copy_number_segments:
+    data_category: Copy Number Variation
+    data_type: Copy Number Segment
+
+cbioportal:
+  api: https://www.cbioportal.org/api
+  studies:
+    - gbm_tcga_pan_can_atlas_2018
+    - lgg_tcga_pan_can_atlas_2018
+
+depmap:
+  subtype_regex: "(?i)glioblastoma.*IDH[- ]?wild|IDH[- ]?wild.*glioblastoma"
+  fallback_primary_disease_regex: "(?i)glioblastoma"
+  gene_effect_thresholds: [-0.5, -1.0]

@@ -1,0 +1,8 @@
+resource,cohort_role,primary_data,access_method,automated,release_or_study_id,notes
+GDC,Discovery and WHO reclassification,RNA-seq; clinical; CN segments; mutations,GDC API/Portal,yes,TCGA-GBM + TCGA-LGG,Query both historical cohorts
+cBioPortal,Genomic cross-check,Mutation; discrete CNA; clinical,REST API,yes,gbm_tcga_pan_can_atlas_2018 + lgg_tcga_pan_can_atlas_2018,Profile IDs discovered per study
+CGGA,External survival validation,RNA-seq; clinical; OS; treatment,CGGA download,import,mRNAseq_693 + mRNAseq_325,Respect current CGGA terms
+GLASS,Progression/recurrence,Paired longitudinal molecular profiles; clinical,Synapse/GLASS,import,GLASS Data Resource,Use paired patient analysis
+CPTAC,Protein validation,Proteome; phosphoproteome; genomics,PDC + GDC,partial,Adult GBM,Keep protein and RNA evidence separate
+DepMap,Functional validation,CRISPR Chronos; model metadata; expression,DepMap Portal,import,current public release,Filter models using current metadata
+Ivy GAP,Spatial validation,LMD RNA-seq; anatomic structure; clinical,Allen API/download,partial,Human Glioblastoma RNASeq,Anatomic rather than survival discovery
