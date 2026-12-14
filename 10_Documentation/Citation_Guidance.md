@@ -1,21 +1,37 @@
-# GBM-CNS5 Citation Guidance
+# Citation guidance
 
-## Resource citation
+GBM-CNS5 is an independently maintained computational
+research framework and curated TCGA glioblastoma patient
+resource aligned with the 2021 WHO Classification of
+Central Nervous System Tumours (WHO CNS5).
 
-Users should cite the final GBM-CNS5 Data Descriptor manuscript and the version-specific public data repository record.
+## Citing GBM-CNS5
+
+Users should cite the version-specific GBM-CNS5 resource
+used in their research.
+
+Citation metadata are provided in the repository-level
+CITATION.cff file.
+
+Repository:
+https://github.com/Lanifowose/GBM-CNS5
 
 ## Upstream source acknowledgement
 
-Users should also acknowledge TCGA, the Genomic Data Commons, the Ceccarelli glioma dataset, cBioPortal PanCancer Atlas and applicable previous classification studies.
+Users should acknowledge The Cancer Genome Atlas (TCGA),
+the National Cancer Institute Genomic Data Commons (GDC),
+cBioPortal, the TCGA PanCancer Atlas and the original
+research publications contributing diagnostic evidence
+and comparative classification annotations.
 
-Complete bibliographic details will be provided in the manuscript and finalized repository documentation.
+Detailed source information and attribution requirements
+are provided in THIRD_PARTY_NOTICES.md and DATA_LICENSE.md.
 
-## Reporting cohort usage
+## Reproducible resource use
 
-Suggested methods wording:
+Users should report the GBM-CNS5 release version, the
+selected patient cohort and any modifications made to
+the original classification or cohort membership.
 
-Patients were selected from the GBM-CNS5 principal cohort using the frozen Frozen_Principal_GBM membership indicator.
-
-The resource comprises retrospectively supported glioblastoma cases under predefined operational diagnostic criteria aligned with WHO CNS5.
-
-The release version, repository DOI and any additional eligibility criteria should be stated in the final research report.
+GBM-CNS5 provides a retrospective research classification
+resource and is not intended for clinical diagnosis.

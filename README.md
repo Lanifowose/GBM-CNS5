@@ -333,10 +333,14 @@ scope of the present study.
 Citation guidance is available
 [here](10_Documentation/Citation_Guidance.md).
 
-The manuscript citation, archived release version,
-Zenodo DOI and applicable licensing information will
-be added following final repository validation and
-publication arrangements.
+GBM-CNS5 is an independently maintained computational
+research framework and curated patient resource. Users
+should cite the version-specific archived resource.
+
+Citation metadata are provided in [CITATION.cff](CITATION.cff).
+Software licensing and third-party data conditions are
+documented in [LICENSE](LICENSE) and
+[DATA_LICENSE.md](DATA_LICENSE.md).
 
 Upstream data remain subject to their original access,
 usage and redistribution conditions.

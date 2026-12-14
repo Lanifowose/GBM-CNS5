@@ -130,10 +130,10 @@ Upstream acquisition and classification scripts, source manifests and reproducib
 
 ## Scope
 
-The resource is intended for reproducible patient classification and cohort selection. Survival, predictive biomarker and downstream biological analyses are outside the scope of this Data Descriptor.
+The resource is intended for reproducible patient classification and cohort selection. Survival, predictive biomarker and downstream biological analyses are outside the scope of this research.
 
 ## Citation and availability
 
-The final manuscript citation, repository DOI, release version and applicable license will be added after repository deposition and publication arrangements are finalized.
-
-This README is a pre-deposition document; it does not imply that a public repository or manuscript DOI already exists.
+GBM-CNS5 is an independently maintained research resource.
+Version-specific citation information is provided through
+the repository citation metadata.

@@ -128,7 +128,7 @@ Do not execute the workflow over an existing frozen publication resource. Use a 
 
 These scripts generate the audit, figures, tables and documentation after the core resource is constructed.
 
-Survival and downstream biological analysis scripts are outside the Data Descriptor workflow.
+Survival and downstream biological analysis scripts are outside the research workflow.
 
 ## 8. Frozen membership verification
 
