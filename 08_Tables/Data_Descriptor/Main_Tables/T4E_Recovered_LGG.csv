@@ -1,0 +1,6 @@
+"Diagnostic_Evidence","Patients","Denominator","Percentage"
+"TERT positive without documented EGFR amplification",16,48,33.33
+"EGFR positive without documented TERT mutation",19,48,39.58
+"Both TERT mutation and EGFR amplification",13,48,27.08
+"At least one accepted molecular feature",48,48,100
+"Curated +7/-10 positive annotation",35,48,72.92

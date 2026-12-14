@@ -1,0 +1,19 @@
+"Cohort","Variable","Status","Patients","Percentage"
+"All_assessed","Resolved IDH status","Mutant",457,40.73
+"All_assessed","Resolved IDH status","Pending source verification",8,0.71
+"All_assessed","Resolved IDH status","Review required",1,0.09
+"All_assessed","Resolved IDH status","Unknown",119,10.61
+"All_assessed","Resolved IDH status","Wildtype",537,47.86
+"All_assessed","H3 diagnostic evidence","Defining hotspot detected",5,0.45
+"All_assessed","H3 diagnostic evidence","Non-hotspot variant reported",17,1.52
+"All_assessed","H3 diagnostic evidence","Sequencing supported; no reported defining hotspot",882,78.61
+"All_assessed","H3 diagnostic evidence","Unknown",218,19.43
+"Principal GBM","Resolved IDH status","Wildtype",387,100
+"Principal GBM","H3 diagnostic evidence","Sequencing supported; no reported defining hotspot",387,100
+"Conservative GBM","Resolved IDH status","Wildtype",357,100
+"Conservative GBM","H3 diagnostic evidence","Sequencing supported; no reported defining hotspot",357,100
+"Provisional GBM","Resolved IDH status","Pending source verification",8,6.3
+"Provisional GBM","Resolved IDH status","Wildtype",119,93.7
+"Provisional GBM","H3 diagnostic evidence","Non-hotspot variant reported",10,7.87
+"Provisional GBM","H3 diagnostic evidence","Sequencing supported; no reported defining hotspot",30,23.62
+"Provisional GBM","H3 diagnostic evidence","Unknown",87,68.5

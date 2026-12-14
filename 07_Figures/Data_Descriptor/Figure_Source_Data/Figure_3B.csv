@@ -1,0 +1,4 @@
+"Supported_Classification_Route","Patients","Percentage","Route","Label"
+"Combined",184,47.55,"Combined evidence","184 (47.5%)"
+"Histological",155,40.05,"Historical histology proxy","155 (40.0%)"
+"Molecular",48,12.4,"Molecular evidence","48 (12.4%)"

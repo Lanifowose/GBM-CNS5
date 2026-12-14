@@ -1,0 +1,5 @@
+"Cohort_ID","Cohort_Name","Description","Analysis_Type"
+"C1","Legacy_TCGA_GBM","Eligible patients from the legacy TCGA-GBM project.","Primary"
+"C2","IDH_Wildtype_TCGA_GBM","Eligible legacy TCGA-GBM patients with supported IDH-wildtype status.","Primary"
+"C3","WHO_CNS5_GBM","Evidence-supported CNS5 GBM patients from TCGA-GBM and TCGA-LGG.","Primary"
+"C4","WHO_CNS5_GBM_Conservative","Evidence-supported CNS5 GBM patients without unresolved diagnostic caution flags.","Sensitivity"

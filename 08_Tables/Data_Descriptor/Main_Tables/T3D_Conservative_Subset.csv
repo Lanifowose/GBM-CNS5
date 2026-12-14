@@ -1,0 +1,4 @@
+"GDC_Project","Principal_Patients","Conservative_Patients","Withheld_From_Subset","Retained_Percent","Withheld_Percent"
+"TCGA-GBM",339,326,13,96.17,3.83
+"TCGA-LGG",48,31,17,64.58,35.42
+"Total",387,357,30,92.25,7.75

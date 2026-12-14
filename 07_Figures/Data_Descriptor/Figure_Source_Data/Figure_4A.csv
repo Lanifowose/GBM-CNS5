@@ -1,0 +1,7 @@
+"GDC_Project","Registered","Coverage_Percent","Project","Status","Patients","Percent"
+"TCGA-GBM",617,98.22,"TCGA-GBM","Assessed",606,98.2171799027553
+"TCGA-GBM",617,98.22,"TCGA-GBM","Not assessed",11,1.78282009724473
+"TCGA-LGG",516,100,"TCGA-LGG","Assessed",516,100
+"TCGA-LGG",516,100,"TCGA-LGG","Not assessed",0,0
+"Total",1133,99.03,"Combined","Assessed",1122,99.0291262135922
+"Total",1133,99.03,"Combined","Not assessed",11,0.970873786407767

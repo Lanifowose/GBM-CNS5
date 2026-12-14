@@ -1,0 +1,8 @@
+"Region","Patients","Intersection","Colour_Group"
+"All_three",378,"All three","Includes our cohort"
+"Our_and_Zakharova_only",4,"Our + Zakharova","Includes our cohort"
+"Our_and_Mendonca_only",5,"Our + Mendonca","Includes our cohort"
+"Zakharova_and_Mendonca_only",38,"Zakharova + Mendonca","Previous studies only"
+"Zakharova_only",6,"Zakharova only","Previous studies only"
+"Mendonca_only",85,"Mendonca only","Previous studies only"
+"Our_only",0,"Our cohort only","Includes our cohort"

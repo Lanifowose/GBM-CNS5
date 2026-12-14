@@ -1,0 +1,31 @@
+"Patient","Study","Classification"
+"TCGA-06-A5U0
+H3.3 G34R","Zakharova (2023)","Unclassified"
+"TCGA-06-A5U0
+H3.3 G34R","de Mendonca (2025)","GBM"
+"TCGA-06-A5U0
+H3.3 G34R","Our workflow","Non-GBM"
+"TCGA-12-0773
+H3.3 G34V","Zakharova (2023)","GBM"
+"TCGA-12-0773
+H3.3 G34V","de Mendonca (2025)","GBM"
+"TCGA-12-0773
+H3.3 G34V","Our workflow","Non-GBM"
+"TCGA-19-1388
+H3.3 G34R","Zakharova (2023)","GBM"
+"TCGA-19-1388
+H3.3 G34R","de Mendonca (2025)","GBM"
+"TCGA-19-1388
+H3.3 G34R","Our workflow","Non-GBM"
+"TCGA-HT-7469
+H3.3 G34R","Zakharova (2023)","Unclassified"
+"TCGA-HT-7469
+H3.3 G34R","de Mendonca (2025)","Unclassified"
+"TCGA-HT-7469
+H3.3 G34R","Our workflow","Non-GBM"
+"TCGA-TM-A84C
+H3.3 K27M","Zakharova (2023)","Unclassified"
+"TCGA-TM-A84C
+H3.3 K27M","de Mendonca (2025)","Unclassified"
+"TCGA-TM-A84C
+H3.3 K27M","Our workflow","Non-GBM"

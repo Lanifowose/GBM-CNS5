@@ -1,0 +1,5 @@
+"Source","Input_File","Exists","SHA256","Checksum_Status"
+"Classification","04_Classification/GBM_CNS5_Classified_Master.rds",TRUE,"d92d591587ed89f2182c33e8e5c3443edc5e1b486d0d3ec7e1feded71565babc","PASS"
+"GDC_Inventory","01_Raw_Data/GDC_Case_Inventory/GDC_TCGA_GBM_LGG_Case_Inventory.rds",TRUE,"8f48da4276be0c6fc7e3d1ffd280f233f3c6d24ae54594eba62d3d6a626f8bad","PASS"
+"Diagnostic_Validation","05_Validation/Diagnostic_Evidence/GBM_CNS5_Diagnostic_Validation_Master.rds",TRUE,"5c72416b0f4c5888dcb295674ed45c91d97c33970bd4409cc4ba9ccb8efb7726","PASS"
+"Benchmarking","05_Validation/Previous_Study_Benchmarking/GBM_CNS5_Benchmarking_Master.rds",TRUE,"d5c2f6bf17302abbbbe5dc10b0dac81ef3bc6dce386dbb28df3f6fe2039f0b11","PASS"

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this computational framework or patient resource in your research, please cite this repository."
+title: "GBM-CNS5: A Computational Framework for Evidence-Supported Reclassification of TCGA Glioblastoma Patients According to WHO CNS5"
+type: software
+authors:
+  - family-names: Anifowose
+    given-names: Lateef
+repository-code: "https://github.com/Lanifowose/GBM-CNS5"
+url: "https://github.com/Lanifowose/GBM-CNS5"
+abstract: >-
+  GBM-CNS5 is a retrospective computational framework for
+  evidence-supported classification of TCGA glioblastoma
+  patients according to operational criteria aligned with
+  WHO CNS5. The framework integrates clinical, histological
+  and molecular evidence while preserving diagnostic
+  uncertainty. The resource contains 1,133 patient records
+  and 50 documented variables, including a principal cohort
+  of 387 supported GBM patients and a conservative subset
+  of 357 patients.
+keywords:
+  - Glioblastoma
+  - GBM
+  - WHO CNS5
+  - WHO 2021
+  - TCGA
+  - IDH-wildtype
+  - Molecular classification
+  - Computational oncology
+  - Bioinformatics
+  - Reproducible research
+  - Patient cohort selection
+  - Diagnostic evidence
+  - R programming

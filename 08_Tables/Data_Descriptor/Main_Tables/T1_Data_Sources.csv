@@ -1,0 +1,7 @@
+"Source","Resource","Evidence_Extracted","Workflow_Role","Qualification"
+"Genomic Data Commons (GDC)","TCGA-GBM and TCGA-LGG case inventory","TCGA patient identifier, GDC case identifier, project and disease type","Population inventory","Eleven registered cases remained unassessed"
+"Ceccarelli et al. (2016)","TCGA diffuse glioma discovery dataset","Histology, grade, curated IDH and molecular diagnostic annotations","Primary curated diagnostic evidence","Historical histology used as a proxy; curated molecular annotation limitations retained"
+"cBioPortal PanCancer Atlas","TCGA-GBM and TCGA-LGG PanCancer Atlas datasets","Clinical annotations, mutation records, sequencing participation and copy-number evidence","Complementary diagnostic evidence","Sequencing participation does not establish locus-specific callability"
+"de Mendonça et al. (2025)","Published patient-level IDH annotations","Additional published IDH annotations","Targeted secondary evidence review","Unverified additional IDH annotations do not independently establish supported GBM eligibility"
+"Zakharova et al. (2023)","Published WHO 2021-aligned classifications","Published patient-level diagnostic categories","Previous study benchmarking","Cross-study comparison; not an independent clinical gold standard"
+"de Mendonça et al. (2025)","Published contemporary glioma classifications","Published patient-level diagnostic categories","Previous study benchmarking","Also contributed secondary IDH evidence; benchmarking is not fully independent"

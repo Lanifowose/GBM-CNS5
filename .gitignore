@@ -1,0 +1,102 @@
+# R and RStudio temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.Rprofile
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+*~
+
+# Raw external datasets
+/01_Raw_Data/*
+!/01_Raw_Data/README.md
+
+# Intermediate research outputs
+/02_Processed_Data/
+/03_Molecular_Evidence/
+/04_Classification/
+
+# Downstream analyses
+/06_Downstream_Analysis/
+/06*.R
+
+# Internal master evidence
+*Final_Master_Evidence*
+*Master_Molecular_Evidence.csv
+*Master_Molecular_Evidence.xlsx
+*Master_Molecular_Evidence.rds
+
+# Internal master dictionaries
+*Master_Dictionary*
+*Master_Data_Dictionary*
+*Master_Review_Queue*
+*Master_Value_Frequencies*
+*Master_Numeric_Summary*
+
+# Original cohort exports
+/09_Final_Resource/GBM_CNS5_Principal.csv
+/09_Final_Resource/GBM_CNS5_Principal.rds
+/09_Final_Resource/GBM_CNS5_Conservative.csv
+/09_Final_Resource/GBM_CNS5_Conservative.rds
+/09_Final_Resource/GBM_CNS5_Expanded.csv
+/09_Final_Resource/GBM_CNS5_Provisional.csv
+/09_Final_Resource/IDH_WT_Legacy_GBM.csv
+/09_Final_Resource/Legacy_TCGA_GBM.csv
+/09_Final_Resource/Non_GBM.csv
+/09_Final_Resource/Not_Assessed.csv
+/09_Final_Resource/Recovered_LGG.csv
+/09_Final_Resource/Unresolved.csv
+/09_Final_Resource/GBM_CNS5_Final_Resource.xlsx
+
+# Duplicate documentation
+Dictionary_Pre_09C_Backup/
+/10_Documentation/Reproducibility/Public_Cohort_Exports/
+/10_Documentation/Reproducibility/Example_Execution_Outputs/
+
+# Superseded figures
+Figure_1_Data_Integration_Workflow.*
+Figure_2_Classification_Workflow.*
+Figure_2_Classification_Workflow_Revised.*
+Figure_3_Classification_and_Evidence.*
+Figure_3A_Classification_Outcomes.*
+
+# Serialized objects
+*_Figure_Objects.rds
+*_Revised_Objects.rds
+*_Publication_Tables.rds
+*_Audit_Tables.rds
+
+# External archives
+*.tar.gz
+*.tgz
+*.zip
+
+# Internal logs and drafts
+/11_Logs/
+/Manuscript_Drafts/
+/Backups/
+
+# Required research files
+!/03B_Master_Molecular_Evidence.R
+!/00_Protocol/Project_Config.rds
+!/09_Final_Resource/GBM_CNS5_Freeze_Record.rds

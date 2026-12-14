@@ -1,0 +1,10 @@
+"Dataset","Missingness_Category","Variables"
+"Master_Evidence_Resource","25% to less than 50%",8
+"Master_Evidence_Resource","50% to less than 75%",66
+"Master_Evidence_Resource","75% to less than 100%",11
+"Master_Evidence_Resource","Complete",16
+"Master_Evidence_Resource","Greater than 0% to less than 25%",194
+"Primary_Patient_Resource","50% to less than 75%",2
+"Primary_Patient_Resource","75% to less than 100%",2
+"Primary_Patient_Resource","Complete",14
+"Primary_Patient_Resource","Greater than 0% to less than 25%",32

@@ -1,0 +1,6 @@
+"Code","Definition","Patients"
+"CNS5_GBM_Supported","Retrospectively supported GBM under the predefined operational criteria.",387
+"CNS5_GBM_Provisional","Potential GBM requiring additional verification or diagnostic evidence.",127
+"Non_GBM","Patient excluded from the GBM category by the applicable operational rules.",462
+"Unresolved","Available evidence insufficient or conflicting for reliable assignment to the supported or provisional GBM categories.",146
+"Not_Assessed","Registered GDC patient outside the assessed population.",11

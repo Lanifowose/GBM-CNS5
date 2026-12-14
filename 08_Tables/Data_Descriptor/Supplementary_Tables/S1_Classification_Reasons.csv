@@ -1,0 +1,21 @@
+"GDC_Project","Final_Classification","Final_Classification_Reason","Patients","Category_Total","Percent_Within_Category"
+"TCGA-GBM","CNS5_GBM_Provisional","Missing H3 diagnostic evidence",87,107,81.31
+"TCGA-GBM","CNS5_GBM_Provisional","Published IDH wildtype annotation pending verification",8,107,7.48
+"TCGA-GBM","CNS5_GBM_Provisional","Nonhotspot H3 variant requires review",7,107,6.54
+"TCGA-GBM","CNS5_GBM_Provisional","Adult clinical context not established",3,107,2.8
+"TCGA-GBM","CNS5_GBM_Provisional","Alternative diagnosis or clinical conflict requires review",2,107,1.87
+"TCGA-GBM","CNS5_GBM_Supported","Retrospective diagnostic evidence supports GBM",339,339,100
+"TCGA-GBM","Non_GBM","Documented IDH-mutant status",38,41,92.68
+"TCGA-GBM","Non_GBM","Defining H3 hotspot detected",3,41,7.32
+"TCGA-GBM","Not_Assessed","Absent from integrated study population; GDC disease type not reported.",11,11,100
+"TCGA-GBM","Unresolved","Insufficient IDH evidence",116,119,97.48
+"TCGA-GBM","Unresolved","No qualifying GBM feature observed",3,119,2.52
+"TCGA-LGG","CNS5_GBM_Provisional","Alternative diagnosis or clinical conflict requires review",9,20,45
+"TCGA-LGG","CNS5_GBM_Provisional","Potentially decisive chromosome 7/10 methodology unverified",9,20,45
+"TCGA-LGG","CNS5_GBM_Provisional","Nonhotspot H3 variant requires review",2,20,10
+"TCGA-LGG","CNS5_GBM_Supported","Retrospective diagnostic evidence supports GBM",48,48,100
+"TCGA-LGG","Non_GBM","Documented IDH-mutant status",419,421,99.52
+"TCGA-LGG","Non_GBM","Defining H3 hotspot detected",2,421,0.48
+"TCGA-LGG","Unresolved","No qualifying GBM feature observed",23,27,85.19
+"TCGA-LGG","Unresolved","Insufficient IDH evidence",3,27,11.11
+"TCGA-LGG","Unresolved","IDH variant or discordant evidence requires review",1,27,3.7

@@ -1,0 +1,5 @@
+"Category","Description","Include_Primary_GBM_Cohort"
+"GBM_CNS5_Supported","Available molecular and histological evidence supports WHO CNS5 GBM.",TRUE
+"GBM_CNS5_Provisional","Available evidence suggests GBM but additional essential evidence is required.",FALSE
+"Non_GBM","Available evidence supports exclusion from the WHO CNS5 GBM cohort.",FALSE
+"Unresolved","Insufficient or conflicting evidence prevents a reliable classification.",FALSE

@@ -1,3 +1,0 @@
-case_id,sample_id,source,age_at_diagnosis,adult_diffuse_astrocytic,idh1_mutant,idh2_mutant,h3_k27_altered,h3_g34_mutant,necrosis,microvascular_proliferation,historic_gbm_diagnosis,tert_promoter_mutant,egfr_amplified,chr7_gain_chr10_loss,chr7_10_call_method,OS_days,OS_event
-DEMO-001,DEMO-001-01,DEMO,61,True,False,False,False,False,,,True,,True,,GISTIC/curated,420,1
-DEMO-002,DEMO-002-01,DEMO,49,True,True,False,False,False,True,,True,,,,,890,1

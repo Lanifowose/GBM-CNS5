@@ -1,0 +1,32 @@
+"Category","Table","Rows","Columns","CSV_Path","Exists"
+"Main manuscript","T1_Data_Sources",6,5,"08_Tables/Data_Descriptor/Main_Tables/T1_Data_Sources.csv",TRUE
+"Main manuscript","T1_Source_Manifest",4,5,"08_Tables/Data_Descriptor/Main_Tables/T1_Source_Manifest.csv",TRUE
+"Main manuscript","T2_Classification_Rules",14,3,"08_Tables/Data_Descriptor/Main_Tables/T2_Classification_Rules.csv",TRUE
+"Main manuscript","T2_Interpretation",9,2,"08_Tables/Data_Descriptor/Main_Tables/T2_Interpretation.csv",TRUE
+"Main manuscript","T3A_Population_Coverage",3,5,"08_Tables/Data_Descriptor/Main_Tables/T3A_Population_Coverage.csv",TRUE
+"Main manuscript","T3B_Classification",6,4,"08_Tables/Data_Descriptor/Main_Tables/T3B_Classification.csv",TRUE
+"Main manuscript","T3C_Cohort_Composition",10,5,"08_Tables/Data_Descriptor/Main_Tables/T3C_Cohort_Composition.csv",TRUE
+"Main manuscript","T3D_Conservative_Subset",3,6,"08_Tables/Data_Descriptor/Main_Tables/T3D_Conservative_Subset.csv",TRUE
+"Main manuscript","T4A_Diagnostic_Routes",4,3,"08_Tables/Data_Descriptor/Main_Tables/T4A_Diagnostic_Routes.csv",TRUE
+"Main manuscript","T4B_Molecular_Markers",9,9,"08_Tables/Data_Descriptor/Main_Tables/T4B_Molecular_Markers.csv",TRUE
+"Main manuscript","T4C_IDH_H3_Evidence",18,5,"08_Tables/Data_Descriptor/Main_Tables/T4C_IDH_H3_Evidence.csv",TRUE
+"Main manuscript","T4D_Uncertainty",10,5,"08_Tables/Data_Descriptor/Main_Tables/T4D_Uncertainty.csv",TRUE
+"Main manuscript","T4E_Recovered_LGG",5,4,"08_Tables/Data_Descriptor/Main_Tables/T4E_Recovered_LGG.csv",TRUE
+"Main manuscript","T4F_Conservative_Reasons",4,4,"08_Tables/Data_Descriptor/Main_Tables/T4F_Conservative_Reasons.csv",TRUE
+"Main manuscript","T5A_Technical_Validation",9,4,"08_Tables/Data_Descriptor/Main_Tables/T5A_Technical_Validation.csv",TRUE
+"Main manuscript","T5B_Study_Agreement",3,7,"08_Tables/Data_Descriptor/Main_Tables/T5B_Study_Agreement.csv",TRUE
+"Main manuscript","T5C_Reverse_Benchmarking",4,3,"08_Tables/Data_Descriptor/Main_Tables/T5C_Reverse_Benchmarking.csv",TRUE
+"Main manuscript","T5D_Study_Overlap",8,2,"08_Tables/Data_Descriptor/Main_Tables/T5D_Study_Overlap.csv",TRUE
+"Main manuscript","T5E_Jaccard_Agreement",3,4,"08_Tables/Data_Descriptor/Main_Tables/T5E_Jaccard_Agreement.csv",TRUE
+"Main manuscript","Table_Notes",23,2,"08_Tables/Data_Descriptor/Main_Tables/Table_Notes.csv",TRUE
+"Main manuscript","Limitations",12,2,"08_Tables/Data_Descriptor/Main_Tables/Limitations.csv",TRUE
+"Supplementary","S1_Classification_Reasons",20,6,"08_Tables/Data_Descriptor/Supplementary_Tables/S1_Classification_Reasons.csv",TRUE
+"Supplementary","S2_Recovered_LGG",48,22,"08_Tables/Data_Descriptor/Supplementary_Tables/S2_Recovered_LGG.csv",TRUE
+"Supplementary","S3_Conservative_Withheld",30,13,"08_Tables/Data_Descriptor/Supplementary_Tables/S3_Conservative_Withheld.csv",TRUE
+"Supplementary","S4_H3_Hotspots",5,13,"08_Tables/Data_Descriptor/Supplementary_Tables/S4_H3_Hotspots.csv",TRUE
+"Supplementary","S5A_Partial_Agreement",9,14,"08_Tables/Data_Descriptor/Supplementary_Tables/S5A_Partial_Agreement.csv",TRUE
+"Supplementary","S5B_Previous_Not_Supported",129,11,"08_Tables/Data_Descriptor/Supplementary_Tables/S5B_Previous_Not_Supported.csv",TRUE
+"Supplementary","S6A_Technical_Audit",121,6,"08_Tables/Data_Descriptor/Supplementary_Tables/S6A_Technical_Audit.csv",TRUE
+"Supplementary","S6B_Membership_Hashes",10,5,"08_Tables/Data_Descriptor/Supplementary_Tables/S6B_Membership_Hashes.csv",TRUE
+"Supplementary","S6C_Export_Consistency",8,6,"08_Tables/Data_Descriptor/Supplementary_Tables/S6C_Export_Consistency.csv",TRUE
+"Supplementary","S7_Variable_Inventory",50,8,"08_Tables/Data_Descriptor/Supplementary_Tables/S7_Variable_Inventory.csv",TRUE

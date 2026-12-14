@@ -1,0 +1,5 @@
+"Source","Input_File"
+"Classification","04_Classification/GBM_CNS5_Classified_Master.rds"
+"GDC_Inventory","01_Raw_Data/GDC_Case_Inventory/GDC_TCGA_GBM_LGG_Case_Inventory.rds"
+"Diagnostic_Validation","05_Validation/Diagnostic_Evidence/GBM_CNS5_Diagnostic_Validation_Master.rds"
+"Benchmarking","05_Validation/Previous_Study_Benchmarking/GBM_CNS5_Benchmarking_Master.rds"

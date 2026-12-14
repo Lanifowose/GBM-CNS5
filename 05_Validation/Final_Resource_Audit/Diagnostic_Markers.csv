@@ -1,0 +1,10 @@
+"Cohort","Diagnostic_Marker","Total","Positive","Negative","Unknown_or_Unverified","Evaluable","Positive_Percent_All","Positive_Percent_Evaluable"
+"GBM_CNS5_Principal","TERT promoter mutation",387,59,4,324,63,15.25,93.65
+"GBM_CNS5_Principal","EGFR amplification",387,206,172,9,378,53.23,54.5
+"GBM_CNS5_Principal","Curated chromosome 7/10 annotation",387,277,96,14,373,71.58,74.26
+"GBM_CNS5_Conservative","TERT promoter mutation",357,43,3,311,46,12.04,93.48
+"GBM_CNS5_Conservative","EGFR amplification",357,198,150,9,348,55.46,56.9
+"GBM_CNS5_Conservative","Curated chromosome 7/10 annotation",357,261,82,14,343,73.11,76.09
+"Recovered_LGG","TERT promoter mutation",48,29,4,15,33,60.42,87.88
+"Recovered_LGG","EGFR amplification",48,32,16,0,48,66.67,66.67
+"Recovered_LGG","Curated chromosome 7/10 annotation",48,35,13,0,48,72.92,72.92

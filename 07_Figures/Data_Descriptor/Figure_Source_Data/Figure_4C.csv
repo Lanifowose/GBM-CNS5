@@ -1,0 +1,21 @@
+"Final_Classification","Patients","Previous_Study","Classification","Study","Total","Percent","Study_Label","Label"
+"CNS5_GBM_Provisional",36,"Zakharova_2023","Provisional GBM","Zakharova (2023)",426,8.45070422535211,"Zakharova (2023)
+(n = 426)","36
+8.5%"
+"CNS5_GBM_Supported",382,"Zakharova_2023","Supported GBM","Zakharova (2023)",426,89.6713615023474,"Zakharova (2023)
+(n = 426)","382
+89.7%"
+"Non_GBM",2,"Zakharova_2023","Non-GBM","Zakharova (2023)",426,0.469483568075117,"Zakharova (2023)
+(n = 426)",""
+"Unresolved",6,"Zakharova_2023","Unresolved","Zakharova (2023)",426,1.40845070422535,"Zakharova (2023)
+(n = 426)",""
+"CNS5_GBM_Provisional",119,"Mendonca_2025","Provisional GBM","de Mendonca (2025)",506,23.5177865612648,"de Mendonca (2025)
+(n = 506)","119
+23.5%"
+"CNS5_GBM_Supported",383,"Mendonca_2025","Supported GBM","de Mendonca (2025)",506,75.6916996047431,"de Mendonca (2025)
+(n = 506)","383
+75.7%"
+"Non_GBM",3,"Mendonca_2025","Non-GBM","de Mendonca (2025)",506,0.592885375494071,"de Mendonca (2025)
+(n = 506)",""
+"Unresolved",1,"Mendonca_2025","Unresolved","de Mendonca (2025)",506,0.197628458498024,"de Mendonca (2025)
+(n = 506)",""

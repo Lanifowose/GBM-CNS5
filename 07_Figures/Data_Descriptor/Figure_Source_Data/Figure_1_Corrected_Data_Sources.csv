@@ -1,0 +1,7 @@
+"Source","Stage","Contribution"
+"GDC","Population inventory","Official TCGA patient inventory"
+"Ceccarelli et al. (2016)","Diagnostic evidence integration","Curated histological and molecular annotations"
+"cBioPortal PanCancer Atlas","Diagnostic evidence integration","Clinical, mutation, sequencing and copy-number data"
+"de Mendonça et al. (2025)","Targeted secondary evidence review","Additional published IDH annotations"
+"Zakharova et al. (2023)","Previous study benchmarking","Patient-level classification comparison"
+"de Mendonça et al. (2025)","Previous study benchmarking","Patient-level classification comparison"

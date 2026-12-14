@@ -1,0 +1,31 @@
+"Patient_ID","GDC_Project","Age_at_Diagnosis","Original_Histological_Grade","TERT_Promoter_Status","EGFR_Amplification_Status","Chr7_10_Curated_Status","Supported_Classification_Route","Methylation_Review_Only","Update11_Review_Required","Update11_Review_Reason","Frozen_Principal_GBM","Frozen_Conservative_GBM"
+"TCGA-06-0650","TCGA-GBM",39,4,"Unknown","Amplified","Negative","Combined",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-06-0882","TCGA-GBM",30,4,"Unknown","Not_amplified","Positive","Histological",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-06-2566","TCGA-GBM",23,4,"Unknown","Not_amplified","Negative","Histological",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-06-2569","TCGA-GBM",24,4,"Unknown","Not_amplified","Negative","Histological",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-12-0616","TCGA-GBM",36,4,"Unknown","Amplified","Negative","Combined",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-12-0826","TCGA-GBM",38,4,"Unknown","Not_amplified","Positive","Histological",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-12-3653","TCGA-GBM",34,4,"Unknown","Amplified","Positive","Combined",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-14-1451","TCGA-GBM",39,4,"Unknown","Not_amplified","Positive","Histological",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-14-3477","TCGA-GBM",38,4,"Unknown","Not_amplified","Negative","Histological",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-19-A60I","TCGA-GBM",39,4,"Unknown","Amplified","Positive","Combined",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-27-1836","TCGA-GBM",33,4,"Unknown","Amplified","Negative","Combined",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-27-1837","TCGA-GBM",36,4,"Unknown","Amplified","Negative","Combined",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-81-5911","TCGA-GBM",33,4,"Unknown","Amplified","Positive","Combined",FALSE,TRUE,"Young adult alternative glioma differential",TRUE,FALSE
+"TCGA-CS-5397","TCGA-LGG",54,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-CS-6186","TCGA-LGG",58,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DB-A64O","TCGA-LGG",59,2,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DU-5847","TCGA-LGG",34,3,"Mutant","Not_amplified","Negative","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Young adult alternative glioma differential; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DU-6402","TCGA-LGG",52,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DU-7006","TCGA-LGG",60,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DU-7012","TCGA-LGG",74,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DU-7290","TCGA-LGG",45,3,"Mutant","Not_amplified","Negative","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DU-8158","TCGA-LGG",57,3,"Mutant","Not_amplified","Negative","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DU-8161","TCGA-LGG",63,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-DU-A5TY","TCGA-LGG",46,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-FG-5963","TCGA-LGG",23,3,"Wildtype","Amplified","Negative","Molecular",TRUE,TRUE,"EGFR-only evidence in patient under 40; Young adult alternative glioma differential; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-FG-7643","TCGA-LGG",49,2,"Mutant","Not_amplified","Negative","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-HT-7854","TCGA-LGG",62,2,"Mutant","Not_amplified","Negative","Molecular",TRUE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-HT-7860","TCGA-LGG",60,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-HT-8011","TCGA-LGG",55,3,"Mutant","Not_amplified","Positive","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE
+"TCGA-HT-A4DS","TCGA-LGG",55,3,"Mutant","Not_amplified","Negative","Molecular",FALSE,TRUE,"Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",TRUE,FALSE

@@ -1,0 +1,10 @@
+"GDC_Project","Final_Classification","Patients","Percentage"
+"TCGA-GBM","CNS5_GBM_Provisional",107,17.34
+"TCGA-GBM","CNS5_GBM_Supported",339,54.94
+"TCGA-GBM","Non_GBM",41,6.65
+"TCGA-GBM","Not_Assessed",11,1.78
+"TCGA-GBM","Unresolved",119,19.29
+"TCGA-LGG","CNS5_GBM_Provisional",20,3.88
+"TCGA-LGG","CNS5_GBM_Supported",48,9.3
+"TCGA-LGG","Non_GBM",421,81.59
+"TCGA-LGG","Unresolved",27,5.23

@@ -1,0 +1,6 @@
+"Patient_ID","GDC_Project","Reviewed_H3_Alteration","All_H3_Reported_Variants","Resolved_IDH_Status","Final_Classification","Final_Classification_Reason","Zakharova_Diagnosis","Zakharova_Category","Mendonca_Diagnosis","Mendonca_Category","Frozen_Principal_GBM","Frozen_Conservative_GBM"
+"TCGA-06-A5U0","TCGA-GBM","H3.3 G34R","H3F3A p.G35R","Wildtype","Non_GBM","Defining H3 hotspot detected","NA. Grade NA.","Unclassified","glioblastoma_IDHwt","GBM",FALSE,FALSE
+"TCGA-12-0773","TCGA-GBM","H3.3 G34V","H3F3A p.G35V","Wildtype","Non_GBM","Defining H3 hotspot detected","Glioblastoma, IDH-wildtype. Grade 4.","GBM","glioblastoma_IDHwt","GBM",FALSE,FALSE
+"TCGA-19-1388","TCGA-GBM","H3.3 G34R","H3F3A p.G35R","Wildtype","Non_GBM","Defining H3 hotspot detected","Glioblastoma, IDH-wildtype. Grade 4.","GBM","glioblastoma_IDHwt","GBM",FALSE,FALSE
+"TCGA-HT-7469","TCGA-LGG","H3.3 G34R","H3F3A p.G35R","Wildtype","Non_GBM","Defining H3 hotspot detected","NA. Grade NA.","Unclassified","unclassified","Unclassified",FALSE,FALSE
+"TCGA-TM-A84C","TCGA-LGG","H3.3 K27M","H3F3A p.K28M","Wildtype","Non_GBM","Defining H3 hotspot detected","NA. Grade NA.","Unclassified","unclassified","Unclassified",FALSE,FALSE

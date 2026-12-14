@@ -1,0 +1,22 @@
+"Region","Study","Member","Intersection","Study_Y"
+"All_three","Our principal cohort",1,"All three",3
+"All_three","Zakharova (2023)",1,"All three",2
+"All_three","de Mendonca (2025)",1,"All three",1
+"Mendonca_only","Our principal cohort",0,"Mendonca only",3
+"Mendonca_only","Zakharova (2023)",0,"Mendonca only",2
+"Mendonca_only","de Mendonca (2025)",1,"Mendonca only",1
+"Zakharova_and_Mendonca_only","Our principal cohort",0,"Zakharova + Mendonca",3
+"Zakharova_and_Mendonca_only","Zakharova (2023)",1,"Zakharova + Mendonca",2
+"Zakharova_and_Mendonca_only","de Mendonca (2025)",1,"Zakharova + Mendonca",1
+"Zakharova_only","Our principal cohort",0,"Zakharova only",3
+"Zakharova_only","Zakharova (2023)",1,"Zakharova only",2
+"Zakharova_only","de Mendonca (2025)",0,"Zakharova only",1
+"Our_and_Mendonca_only","Our principal cohort",1,"Our + Mendonca",3
+"Our_and_Mendonca_only","Zakharova (2023)",0,"Our + Mendonca",2
+"Our_and_Mendonca_only","de Mendonca (2025)",1,"Our + Mendonca",1
+"Our_and_Zakharova_only","Our principal cohort",1,"Our + Zakharova",3
+"Our_and_Zakharova_only","Zakharova (2023)",1,"Our + Zakharova",2
+"Our_and_Zakharova_only","de Mendonca (2025)",0,"Our + Zakharova",1
+"Our_only","Our principal cohort",1,"Our cohort only",3
+"Our_only","Zakharova (2023)",0,"Our cohort only",2
+"Our_only","de Mendonca (2025)",0,"Our cohort only",1

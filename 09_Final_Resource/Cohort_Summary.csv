@@ -1,0 +1,11 @@
+"Cohort","Total","TCGA_GBM","TCGA_LGG"
+"GBM_CNS5_Principal",387,339,48
+"GBM_CNS5_Conservative",357,326,31
+"GBM_CNS5_Provisional",127,107,20
+"Non_GBM",462,41,421
+"Unresolved",146,119,27
+"Not_Assessed",11,11,0
+"Legacy_TCGA_GBM",606,606,0
+"IDH_WT_Legacy_GBM",444,444,0
+"GBM_CNS5_Expanded",514,446,68
+"Recovered_LGG",48,0,48

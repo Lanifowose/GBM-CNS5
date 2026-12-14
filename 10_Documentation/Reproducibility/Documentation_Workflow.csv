@@ -1,0 +1,11 @@
+"Order","Stage","Script","Purpose","Exists","Relative_Path"
+12,"08A","08A_Final_Data_Resource_Audit.R","Final frozen resource audit.",TRUE,"08A_Final_Data_Resource_Audit.R"
+13,"08B","08B_Publication_Figures.R","Generate publication figures.",TRUE,"08B_Publication_Figures.R"
+14,"08B correction","08B_Figure_1_Correction.R","Correct Figure 1 source attribution.",TRUE,"08B_Figure_1_Correction.R"
+15,"08B correction","08B_Figure_2_Correction.R","Correct Figure 2 classification workflow.",TRUE,"08B_Figure_2_Correction.R"
+16,"08B correction","08B_Figure_3_Correction.R","Correct Figure 3 classification panels.",TRUE,"08B_Figure_3_Correction.R"
+17,"08C","08C_Publication_Tables.R","Generate publication tables.",TRUE,"08C_Publication_Tables.R"
+18,"09A","09A_Data_Dictionary.R","Generate structural data dictionaries.",TRUE,"09A_Data_Dictionary.R"
+19,"09A verification","09A_Primary_Dictionary_Verification.R","Verify primary dictionary and extract provenance.",TRUE,"09A_Primary_Dictionary_Verification.R"
+20,"09B","09B_README_and_Usage.R","Generate final dictionary, README and usage guide.",TRUE,"09B_README_and_Usage.R"
+21,"09C","09C_Reproducibility_Documentation.R","Document reproducibility readiness.",FALSE,

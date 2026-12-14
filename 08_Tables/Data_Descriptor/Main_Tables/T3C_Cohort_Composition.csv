@@ -1,0 +1,11 @@
+"Cohort","Patients","TCGA_GBM","TCGA_LGG","Percent_From_TCGA_LGG"
+"Principal GBM",387,339,48,12.4
+"Conservative GBM",357,326,31,8.68
+"Provisional GBM",127,107,20,15.75
+"Non-GBM",462,41,421,91.13
+"Unresolved",146,119,27,18.49
+"Not assessed",11,11,0,0
+"Legacy TCGA-GBM",606,606,0,0
+"IDH-wildtype legacy TCGA-GBM",444,444,0,0
+"Expanded GBM",514,446,68,13.23
+"Recovered TCGA-LGG",48,0,48,100

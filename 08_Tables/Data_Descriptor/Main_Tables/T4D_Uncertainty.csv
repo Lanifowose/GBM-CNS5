@@ -1,0 +1,11 @@
+"Classification","Classification_Reason","Patients","Category_Total","Percent_Within_Category"
+"Provisional GBM","Adult clinical context not established",3,127,2.36
+"Provisional GBM","Alternative diagnosis or clinical conflict requires review",11,127,8.66
+"Provisional GBM","Missing H3 diagnostic evidence",87,127,68.5
+"Provisional GBM","Nonhotspot H3 variant requires review",9,127,7.09
+"Provisional GBM","Potentially decisive chromosome 7/10 methodology unverified",9,127,7.09
+"Provisional GBM","Published IDH wildtype annotation pending verification",8,127,6.3
+"Not assessed","Absent from integrated study population; GDC disease type not reported.",11,11,100
+"Unresolved","IDH variant or discordant evidence requires review",1,146,0.68
+"Unresolved","Insufficient IDH evidence",119,146,81.51
+"Unresolved","No qualifying GBM feature observed",26,146,17.81

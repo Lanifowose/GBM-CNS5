@@ -1,0 +1,4 @@
+"Comparison","Intersection","Union","Jaccard_Index"
+"Our principal vs Zakharova",382,431,0.88631090487239
+"Our principal vs Mendonca",383,510,0.750980392156863
+"Zakharova vs Mendonca",416,516,0.806201550387597

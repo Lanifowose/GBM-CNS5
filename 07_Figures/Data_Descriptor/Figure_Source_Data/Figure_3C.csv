@@ -1,0 +1,16 @@
+"Diagnostic_Marker","Total","Status","Patients","Marker","Percent","Label"
+"TERT promoter mutation",387,"Positive",59,"TERT promoter",15.2454780361757,"59
+15.2%"
+"TERT promoter mutation",387,"Negative annotation",4,"TERT promoter",1.03359173126615,""
+"TERT promoter mutation",387,"Unknown",324,"TERT promoter",83.7209302325581,"324
+83.7%"
+"EGFR amplification",387,"Positive",206,"EGFR amplification",53.2299741602067,"206
+53.2%"
+"EGFR amplification",387,"Negative annotation",172,"EGFR amplification",44.4444444444444,"172
+44.4%"
+"EGFR amplification",387,"Unknown",9,"EGFR amplification",2.32558139534884,""
+"Curated chromosome 7/10 annotation",387,"Positive",277,"Curated +7/-10",71.5762273901809,"277
+71.6%"
+"Curated chromosome 7/10 annotation",387,"Negative annotation",96,"Curated +7/-10",24.8062015503876,"96
+24.8%"
+"Curated chromosome 7/10 annotation",387,"Unknown",14,"Curated +7/-10",3.61757105943152,""

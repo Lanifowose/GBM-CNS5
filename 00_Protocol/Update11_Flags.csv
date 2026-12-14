@@ -1,0 +1,6 @@
+"Flag_ID","Flag_Name","Description"
+"U11_01","TERT_Only_Low_Grade","Histologically low-grade tumour with TERT promoter mutation as the sole qualifying feature."
+"U11_02","EGFR_Only_Under40","Patient younger than 40 years with EGFR amplification as the sole qualifying feature."
+"U11_03","Chr7_10_Only_Under40","Patient younger than 40 years with combined chromosome 7 gain and chromosome 10 loss as the sole feature."
+"U11_04","Alternative_Glioma_Under40","Consideration of alternative diffuse glioma entities in younger patients."
+"U11_05","Update11_Assessment_Incomplete","Insufficient age, histological or molecular evidence to assess the applicable recommendations."

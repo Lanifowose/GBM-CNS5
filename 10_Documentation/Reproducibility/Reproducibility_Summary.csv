@@ -1,0 +1,20 @@
+"Metric","Count"
+"Registered patients",1133
+"Assessed patients",1122
+"Primary resource variables",50
+"Principal GBM patients",387
+"Conservative GBM patients",357
+"Core upstream scripts located",11
+"Documentation scripts located",9
+"Scripts inspected",20
+"Software dependencies identified",14
+"Raw source files inventoried",36
+"Publication candidate files hashed",60
+"Portability findings",202
+"Frozen membership hashes passed",10
+"Example cohorts verified",7
+"Restricted public exports verified",2
+"QC checks",35
+"QC checks passed",35
+"QC checks failed",0
+"Frozen resource files changed",0

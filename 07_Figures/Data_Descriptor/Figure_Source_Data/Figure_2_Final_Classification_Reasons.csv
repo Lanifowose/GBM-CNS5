@@ -1,0 +1,14 @@
+"Classification","Classification_Reason","Patients"
+"Not_Assessed","Absent from integrated study population; GDC disease type not reported.",11
+"CNS5_GBM_Provisional","Adult clinical context not established",3
+"CNS5_GBM_Provisional","Alternative diagnosis or clinical conflict requires review",11
+"Non_GBM","Defining H3 hotspot detected",5
+"Non_GBM","Documented IDH-mutant status",457
+"Unresolved","IDH variant or discordant evidence requires review",1
+"Unresolved","Insufficient IDH evidence",119
+"CNS5_GBM_Provisional","Missing H3 diagnostic evidence",87
+"Unresolved","No qualifying GBM feature observed",26
+"CNS5_GBM_Provisional","Nonhotspot H3 variant requires review",9
+"CNS5_GBM_Provisional","Potentially decisive chromosome 7/10 methodology unverified",9
+"CNS5_GBM_Provisional","Published IDH wildtype annotation pending verification",8
+"CNS5_GBM_Supported","Retrospective diagnostic evidence supports GBM",387

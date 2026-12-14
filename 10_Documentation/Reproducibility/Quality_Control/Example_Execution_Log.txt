@@ -1,0 +1,13 @@
+Exit status: 0
+
+Warning message:
+package 'readr' was built under R version 4.5.3
+                             Cohort Patients
+Principal_GBM         Principal_GBM      387
+Conservative_GBM   Conservative_GBM      357
+Provisional_GBM     Provisional_GBM      127
+Expanded_GBM           Expanded_GBM      514
+Legacy_TCGA_GBM     Legacy_TCGA_GBM      606
+IDH_WT_Legacy_GBM IDH_WT_Legacy_GBM      444
+Recovered_LGG         Recovered_LGG       48
+GBM-CNS5 example cohort selection complete.

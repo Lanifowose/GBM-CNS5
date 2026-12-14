@@ -1,0 +1,4 @@
+"Cohort","Patients","Zakharova_GBM","Mendonca_GBM","Both_Previous_Studies","At_Least_One_Previous_Study","Alternative_Diagnosis"
+"Principal GBM",387,"382 (98.71%)","383 (98.97%)","378 (97.67%)","387 (100.00%)",0
+"Conservative GBM",357,"352 (98.60%)","354 (99.16%)","349 (97.76%)","357 (100.00%)",0
+"Recovered TCGA-LGG",48,"46 (95.83%)","44 (91.67%)","42 (87.50%)","48 (100.00%)",0

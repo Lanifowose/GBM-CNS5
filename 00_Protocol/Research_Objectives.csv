@@ -1,0 +1,5 @@
+"Objective_ID","Objective"
+"O1","Identify TCGA patients meeting available WHO CNS5 diagnostic criteria for glioblastoma."
+"O2","Remove ineligible legacy TCGA-GBM patients and recover eligible molecular GBM patients from TCGA-LGG."
+"O3","Validate the reference cohort against published classifications and assess the impact of cohort selection on downstream clinical and biological analyses."
+"O4","Produce an analysis-ready, documented and reproducible GBM reference dataset for public release."

@@ -1,0 +1,5 @@
+"Original_TCGA_Project","Recorded_Review_Reason","Patients","Percent_Of_Withheld"
+"TCGA-GBM","Young adult alternative glioma differential",13,43.33
+"TCGA-LGG","EGFR-only evidence in patient under 40; Young adult alternative glioma differential; Other molecular criteria incompletely assessed",1,3.33
+"TCGA-LGG","Histologically low-grade TERT-only evidence; Other molecular criteria incompletely assessed",15,50
+"TCGA-LGG","Histologically low-grade TERT-only evidence; Young adult alternative glioma differential; Other molecular criteria incompletely assessed",1,3.33

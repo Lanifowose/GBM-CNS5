@@ -1,0 +1,6 @@
+"Classification","TCGA-GBM","TCGA-LGG","Total"
+"Supported GBM",339,48,387
+"Provisional GBM",107,20,127
+"Non-GBM",41,421,462
+"Unresolved",119,27,146
+"Not assessed",11,0,11
