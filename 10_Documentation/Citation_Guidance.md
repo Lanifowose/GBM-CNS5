@@ -4,18 +4,6 @@
 
 Users should cite the final GBM-CNS5 Data Descriptor manuscript and the version-specific public data repository record.
 
-## Proposed manuscript title
-
-An evidence-supported glioblastoma patient resource for The Cancer Genome Atlas aligned with the 2021 WHO CNS classification.
-
-## Pending publication metadata
-
-- Final author list: to be confirmed.
-- Manuscript DOI: not yet assigned.
-- Repository DOI: not yet assigned.
-- Public release version: to be finalized.
-- License: to be finalized after source-rights review.
-
 ## Upstream source acknowledgement
 
 Users should also acknowledge TCGA, the Genomic Data Commons, the Ceccarelli glioma dataset, cBioPortal PanCancer Atlas and applicable previous classification studies.
