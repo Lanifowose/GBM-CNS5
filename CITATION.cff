@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this computational framework or patient resource in your research, please cite this repository."
 title: "GBM-CNS5: A Computational Framework for Evidence-Supported Reclassification of TCGA Glioblastoma Patients According to WHO CNS5"
 type: software
+version: "1.0.0"
 authors:
   - family-names: Anifowose
     given-names: Lateef
