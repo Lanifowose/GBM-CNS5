@@ -35,3 +35,17 @@ the original classification or cohort membership.
 
 GBM-CNS5 provides a retrospective research classification
 resource and is not intended for clinical diagnosis.
+
+## Permanent research archive
+
+GBM-CNS5 version 1.0.0 is permanently archived on Zenodo.
+
+Version-specific DOI:
+https://doi.org/10.5281/zenodo.25238151
+
+## Recommended citation
+
+Anifowose, L. (2026). GBM-CNS5: A Computational Framework
+for Evidence-Supported Reclassification of TCGA Glioblastoma
+Patients According to WHO CNS5 (Version 1.0.0) [Dataset].
+Zenodo. https://doi.org/10.5281/zenodo.25238151

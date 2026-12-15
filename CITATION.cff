@@ -3,6 +3,7 @@ message: "If you use this computational framework or patient resource in your re
 title: "GBM-CNS5: A Computational Framework for Evidence-Supported Reclassification of TCGA Glioblastoma Patients According to WHO CNS5"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25238151"
 authors:
   - family-names: Anifowose
     given-names: Lateef

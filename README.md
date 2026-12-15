@@ -1,4 +1,5 @@
 # GBM-CNS5
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25238151.svg)](https://doi.org/10.5281/zenodo.25238151)
 
 ## A computational framework for evidence-supported
 ## reclassification of TCGA glioblastoma patients
@@ -329,6 +330,9 @@ and downstream biological validation are outside the
 scope of the present study.
 
 ## Citation and availability
+**Permanent research archive (v1.0.0):**
+https://doi.org/10.5281/zenodo.25238151
+
 
 Citation guidance is available
 [here](10_Documentation/Citation_Guidance.md).
